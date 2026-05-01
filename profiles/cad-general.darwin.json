@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "app_name": "cad-general",
+  "display_name": "CAD General",
+  "notes": "Generic desktop-CAD profile with orbit, pan, zoom, view shortcuts, and a system menu guide button.",
+  "left_stick": {
+    "mode": "mouse_move",
+    "deadzone": 0.12,
+    "multiplier": 18.0,
+    "sensitivity": 65
+  },
+  "right_stick": {
+    "deadzone": 0.35,
+    "up": {
+      "type": "key_hold",
+      "label": "Pan Up",
+      "key": null,
+      "keys": [
+        "up"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "down": {
+      "type": "key_hold",
+      "label": "Pan Down",
+      "key": null,
+      "keys": [
+        "down"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "left": {
+      "type": "key_hold",
+      "label": "Pan Left",
+      "key": null,
+      "keys": [
+        "left"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "right": {
+      "type": "key_hold",
+      "label": "Pan Right",
+      "key": null,
+      "keys": [
+        "right"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    }
+  },
+  "triggers": {
+    "left": {
+      "type": "scroll",
+      "label": "Zoom In",
+      "key": null,
+      "keys": null,
+      "mouse_button": null,
+      "delta_y": 5,
+      "threshold": 0.45,
+      "special": null
+    },
+    "right": {
+      "type": "scroll",
+      "label": "Zoom Out",
+      "key": null,
+      "keys": null,
+      "mouse_button": null,
+      "delta_y": -5,
+      "threshold": 0.45,
+      "special": null
+    }
+  },
+  "buttons": {
+    "a": {
+      "type": "key_tap",
+      "label": "Confirm",
+      "key": null,
+      "keys": [
+        "enter"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "b": {
+      "type": "key_tap",
+      "label": "Cancel",
+      "key": null,
+      "keys": [
+        "escape"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "x": {
+      "type": "key_tap",
+      "label": "Fit / Frame",
+      "key": null,
+      "keys": [
+        "f"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "y": {
+      "type": "key_tap",
+      "label": "Orbit Tool",
+      "key": null,
+      "keys": [
+        "space"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "lb": {
+      "type": "key_combo_hold",
+      "label": "Alt Modifier",
+      "key": null,
+      "keys": [
+        "alt"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "rb": {
+      "type": "key_combo_hold",
+      "label": "Shift Modifier",
+      "key": null,
+      "keys": [
+        "shift"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "back": {
+      "type": "key_tap",
+      "label": "Properties",
+      "key": null,
+      "keys": [
+        "p"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "start": {
+      "type": "key_tap",
+      "label": "Search / Command",
+      "key": null,
+      "keys": [
+        "s"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "guide": {
+      "type": "special_tap",
+      "label": "System Menu",
+      "key": null,
+      "keys": null,
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": "system_menu"
+    },
+    "left_stick_press": {
+      "type": "mouse_button_hold",
+      "label": "Orbit Hold",
+      "key": null,
+      "keys": null,
+      "mouse_button": "middle",
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "right_stick_press": {
+      "type": "mouse_button_tap",
+      "label": "Context Click",
+      "key": null,
+      "keys": null,
+      "mouse_button": "right",
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    }
+  },
+  "dpad": {
+    "up": {
+      "type": "key_tap",
+      "label": "Up",
+      "key": null,
+      "keys": [
+        "up"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "down": {
+      "type": "key_tap",
+      "label": "Down",
+      "key": null,
+      "keys": [
+        "down"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "left": {
+      "type": "key_tap",
+      "label": "Left",
+      "key": null,
+      "keys": [
+        "left"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "right": {
+      "type": "key_tap",
+      "label": "Right",
+      "key": null,
+      "keys": [
+        "right"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    }
+  }
+}

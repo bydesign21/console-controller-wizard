@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "app_name": "navisworks",
+  "display_name": "Navisworks",
+  "notes": "Navisworks starter profile with review-oriented navigation and view stepping defaults.",
+  "left_stick": {
+    "mode": "mouse_move",
+    "deadzone": 0.12,
+    "multiplier": 18.0,
+    "sensitivity": 65
+  },
+  "right_stick": {
+    "deadzone": 0.35,
+    "up": {
+      "type": "key_hold",
+      "label": "Pan Up",
+      "key": "up",
+      "keys": [
+        "up"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "down": {
+      "type": "key_hold",
+      "label": "Pan Down",
+      "key": "down",
+      "keys": [
+        "down"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "left": {
+      "type": "key_hold",
+      "label": "Pan Left",
+      "key": "left",
+      "keys": [
+        "left"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "right": {
+      "type": "key_hold",
+      "label": "Pan Right",
+      "key": "right",
+      "keys": [
+        "right"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    }
+  },
+  "triggers": {
+    "left": {
+      "type": "scroll",
+      "label": "Zoom In",
+      "key": null,
+      "keys": null,
+      "mouse_button": null,
+      "delta_y": 5,
+      "threshold": 0.45,
+      "special": null
+    },
+    "right": {
+      "type": "scroll",
+      "label": "Zoom Out",
+      "key": null,
+      "keys": null,
+      "mouse_button": null,
+      "delta_y": -5,
+      "threshold": 0.45,
+      "special": null
+    }
+  },
+  "buttons": {
+    "a": {
+      "type": "key_tap",
+      "label": "Confirm",
+      "key": "enter",
+      "keys": [
+        "enter"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "b": {
+      "type": "key_tap",
+      "label": "Cancel",
+      "key": "escape",
+      "keys": [
+        "escape"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "x": {
+      "type": "key_tap",
+      "label": "Fit Selected",
+      "key": "f",
+      "keys": [
+        "f"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "y": {
+      "type": "key_tap",
+      "label": "Navigation Wheel",
+      "key": "space",
+      "keys": [
+        "space"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "lb": {
+      "type": "key_tap",
+      "label": "Previous Viewpoint",
+      "key": "left",
+      "keys": [
+        "left"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "rb": {
+      "type": "key_tap",
+      "label": "Next Viewpoint",
+      "key": "right",
+      "keys": [
+        "right"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "back": {
+      "type": "key_tap",
+      "label": "Properties",
+      "key": "p",
+      "keys": [
+        "p"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "start": {
+      "type": "key_tap",
+      "label": "Search",
+      "key": "s",
+      "keys": [
+        "s"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "guide": {
+      "type": "special_tap",
+      "label": "System Menu",
+      "key": null,
+      "keys": null,
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": "system_menu"
+    },
+    "left_stick_press": {
+      "type": "mouse_button_hold",
+      "label": "Orbit Hold",
+      "key": null,
+      "keys": null,
+      "mouse_button": "middle",
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "right_stick_press": {
+      "type": "mouse_button_tap",
+      "label": "Context Click",
+      "key": null,
+      "keys": null,
+      "mouse_button": "right",
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    }
+  },
+  "dpad": {
+    "up": {
+      "type": "key_tap",
+      "label": "Nudge Up",
+      "key": "up",
+      "keys": [
+        "up"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "down": {
+      "type": "key_tap",
+      "label": "Nudge Down",
+      "key": "down",
+      "keys": [
+        "down"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "left": {
+      "type": "key_tap",
+      "label": "Nudge Left",
+      "key": "left",
+      "keys": [
+        "left"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    },
+    "right": {
+      "type": "key_tap",
+      "label": "Nudge Right",
+      "key": "right",
+      "keys": [
+        "right"
+      ],
+      "mouse_button": null,
+      "delta_y": null,
+      "threshold": null,
+      "special": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "app_name": "inventor",
+  "display_name": "Inventor",
+  "notes": "Inventor starter profile aimed at model navigation, fit, view control, and common modifier access.",
+  "left_stick": {
+    "mode": "mouse_move",
+    "deadzone": 0.12,
+    "multiplier": 18.0,
+    "sensitivity": 65
+  },
+  "right_stick": {
+    "deadzone": 0.35,
+    "up": { "type": "key_hold", "keys": ["up"], "label": "Pan Up" },
+    "down": { "type": "key_hold", "keys": ["down"], "label": "Pan Down" },
+    "left": { "type": "key_hold", "keys": ["left"], "label": "Pan Left" },
+    "right": { "type": "key_hold", "keys": ["right"], "label": "Pan Right" }
+  },
+  "triggers": {
+    "left": { "type": "scroll", "delta_y": 5, "threshold": 0.45, "label": "Zoom In" },
+    "right": { "type": "scroll", "delta_y": -5, "threshold": 0.45, "label": "Zoom Out" }
+  },
+  "buttons": {
+    "a": { "type": "key_tap", "keys": ["enter"], "label": "Confirm" },
+    "b": { "type": "key_tap", "keys": ["escape"], "label": "Cancel" },
+    "x": { "type": "key_tap", "keys": ["f"], "label": "Fit" },
+    "y": { "type": "key_tap", "keys": ["v"], "label": "View Command" },
+    "lb": { "type": "key_combo_hold", "keys": ["shift"], "label": "Shift Modifier" },
+    "rb": { "type": "key_combo_hold", "keys": ["control"], "label": "Control Modifier" },
+    "back": { "type": "key_tap", "keys": ["p"], "label": "Properties" },
+    "start": { "type": "key_tap", "keys": ["s"], "label": "Search" },
+    "guide": { "type": "special_tap", "special": "system_menu", "label": "System Menu" },
+    "left_stick_press": { "type": "mouse_button_hold", "mouse_button": "middle", "label": "Orbit Hold" },
+    "right_stick_press": { "type": "mouse_button_tap", "mouse_button": "right", "label": "Context Click" }
+  },
+  "dpad": {
+    "up": { "type": "key_tap", "keys": ["up"], "label": "Up" },
+    "down": { "type": "key_tap", "keys": ["down"], "label": "Down" },
+    "left": { "type": "key_tap", "keys": ["left"], "label": "Left" },
+    "right": { "type": "key_tap", "keys": ["right"], "label": "Right" }
+  }
+}
